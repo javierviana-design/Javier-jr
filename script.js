@@ -24,5 +24,5 @@ function mudaTema() {
     if (corpoPagina.classlist.remove("tema-escuro");
 } else {
     corpoPagina.classlist.add("tema-escuro");
-}
+  }
 }
